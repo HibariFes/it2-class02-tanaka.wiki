@@ -11,11 +11,3 @@
 
 ## ⓷インデックスファイルを作成します。
 お好みのテキストエディタをつかみ、あなたのプロジェクトにindex.htmlファイルを追加します。
-index.htmlを
-<！DOCTYPE HTML> 
-<HTML> 
-<BODY> 
-<H1>のHello World </ H1> 
-<P>私 ​​はGitHubのページでホストされています。</ p> 
-</ BODY> 
-</ HTML>
